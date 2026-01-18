@@ -1,0 +1,94 @@
+{
+   "checksum": "2459963da5c2ced7d1a521a496d75af3",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "children": [ {
+               "date_added": "13389702413956976",
+               "date_last_used": "13389702446412306",
+               "guid": "3bb6652e-2320-4930-b6f4-b1ddd067ed2b",
+               "id": "10",
+               "name": "Master Flutter in Just 8 Hours | Full Course Hindi ‪@HindiCodepur‬ - YouTube",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://www.youtube.com/watch?v=j-LOab_PzzU&t=96s",
+               "visit_count": 2
+            } ],
+            "date_added": "13389702430183654",
+            "date_last_used": "0",
+            "date_modified": "13389702430183654",
+            "guid": "58f603a6-2a36-41e5-ad49-055ad34de6d7",
+            "id": "9",
+            "name": "flutter",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "date_added": "13408679389210539",
+            "date_last_used": "0",
+            "guid": "93fadd08-e7c2-4e8d-a3d7-6209666ccd9c",
+            "id": "8",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13408679389210443",
+            "date_last_used": "0",
+            "guid": "446f70b2-ac4f-42e7-9f03-0f14fd4e9ba8",
+            "id": "7",
+            "name": "Agoda",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=agoda&c=232&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13408679389210177",
+            "date_last_used": "0",
+            "guid": "96ba53de-9a22-4d61-852d-4606881a8530",
+            "id": "6",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         } ],
+         "date_added": "13408679388996370",
+         "date_last_used": "0",
+         "date_modified": "13408679389210539",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13408679388996370",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13408679388996370",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCHR+18KaAQAAKg4QABgBIAAoBjAAOABAABIAKhhhcHIrbTBGN2pabVNmMSt5b2Q2c1FnPT1IA6AGDBKsAQgKEqcBChw5djAyZXVsL2c2R3cvSlFmdGZTaWFROGJLUGs9EiQzYmI2NjUyZS0yMzIwLTQ5MzAtYjZmNC1iMWRkZDA2N2VkMmIYACAAKAAwje6spp0zOJvxrKadM0Cb8aymnTNKHG1UM0VJSVNtdlpOaVBVSWhIMnA5T0k2Wnp5WT1aHiIcTzZqQTEvYlhFYXowQ2x1VzFIQXhQNk5jK21RPWX9nIxKwj4CYAUSrAEICRKnAQoccXFzZjdQWEtsazBtR3NhZUtjejZZaE1pKy9NPRIkNThmNjAzYTYtMmEzNi00MWU1LWFkNDktMDU1YWQzNGRlNmQ3GAAgACgAMIuohfycMzjOs4X8nDNAzrOF/JwzShxoNVI0cDdPSnlYRlFsT3dWRGZwbXRZb0IycTQ9Wh4iHDVkaHJSNE90SG5ENDMyeEFJL2tYR1ladnRuWT1lAAAAAMI+AmAAEo4BCAISiQEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SJGU0MzJlNWU4LTI2ZjQtNWJhMi1iM2Q0LTkwZDAzZGI3Y2Y5ZRgAIAAoADCamby43zI49qG8uN8yQPahvLjfMkocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAADCPgJgABKOAQgBEokBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9EiRjMDc5YjZkMi00ODJlLTU2MmQtOTkzNC02ZDc4N2Q3ZDJhNzQYACAAKAAwmZm8uN8yOMuhvLjfMkDLoby43zJKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAwj4CYAASjgEIAxKJAQocbmpnRHU4OGVDcnZYcDg2cEQ3ZkhHY3FGcDg4PRIkNmM5YWNlZTctMDczNS01YWQ4LTk1OWItYmQxZjk4ZTViYWM2GAAgACgAMJ+ZvLjfMjjKory43zJAyqK8uN8yShx5ek5CMDFjbjU0QTdjUlUwdVQrL1BnbVR0VW89WgBlAAAAAMI+AmAAMAA4AA==",
+   "version": 1
+}

@@ -1,0 +1,5 @@
+2025/11/27-06:39:52.729 cdc Creating DB C:\Users\aazaz\AppData\Local\Temp\flutter_tools.89a4caca\flutter_tools_chrome_device.e4e2cc37\Default\EdgeCoupons/coupons_data.db since it was missing.
+2025/11/27-06:39:52.743 cdc Reusing MANIFEST C:\Users\aazaz\AppData\Local\Temp\flutter_tools.89a4caca\flutter_tools_chrome_device.e4e2cc37\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2025/11/27-06:39:52.909 e20 Level-0 table #5: started
+2025/11/27-06:39:52.913 e20 Level-0 table #5: 672532 bytes OK
+2025/11/27-06:39:52.915 e20 Delete type=0 #3

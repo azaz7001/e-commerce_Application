@@ -1,0 +1,127 @@
+{
+   "checksum": "fadffaa54c2df307ca91be559c55dadc",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13408776495309757",
+            "date_last_used": "0",
+            "guid": "81f8f2ae-a18a-455e-ab9b-a92c66a3a29f",
+            "id": "15",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13408776495309560",
+            "date_last_used": "0",
+            "guid": "f80e4cc6-2fe6-46cd-91e8-b23af5b3db97",
+            "id": "14",
+            "name": "Agoda",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=agoda&c=232&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13408776495309193",
+            "date_last_used": "0",
+            "guid": "110529e8-3f38-4b5a-ae29-b86f8e497fda",
+            "id": "13",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         }, {
+            "children": [ {
+               "date_added": "13389702413956976",
+               "date_last_used": "13389702446412306",
+               "guid": "3bb6652e-2320-4930-b6f4-b1ddd067ed2b",
+               "id": "10",
+               "name": "Master Flutter in Just 8 Hours | Full Course Hindi ‪@HindiCodepur‬ - YouTube",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://www.youtube.com/watch?v=j-LOab_PzzU&t=96s",
+               "visit_count": 2
+            } ],
+            "date_added": "13389702430183654",
+            "date_last_used": "0",
+            "date_modified": "13389702430183654",
+            "guid": "58f603a6-2a36-41e5-ad49-055ad34de6d7",
+            "id": "9",
+            "name": "flutter",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "date_added": "13408679389210539",
+            "date_last_used": "0",
+            "guid": "93fadd08-e7c2-4e8d-a3d7-6209666ccd9c",
+            "id": "8",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13408679389210443",
+            "date_last_used": "0",
+            "guid": "446f70b2-ac4f-42e7-9f03-0f14fd4e9ba8",
+            "id": "7",
+            "name": "Agoda",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=agoda&c=232&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13408679389210177",
+            "date_last_used": "0",
+            "guid": "96ba53de-9a22-4d61-852d-4606881a8530",
+            "id": "6",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         } ],
+         "date_added": "13408679388996370",
+         "date_last_used": "0",
+         "date_modified": "13408776495309757",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13408679388996370",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13408679388996370",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCHR+18KaAQAAKg4QABgBIAAoBjAAOABAABIAKhhhcHIrbTBGN2pabVNmMSt5b2Q2c1FnPT1IA6AGDBKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQ2YzlhY2VlNy0wNzM1LTVhZDgtOTU5Yi1iZDFmOThlNWJhYzYYACAAKAAwn5m8uN8yOMqivLjfMkDKory43zJKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAASjgEIARKJAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkYzA3OWI2ZDItNDgyZS01NjJkLTk5MzQtNmQ3ODdkN2QyYTc0GAAgACgAMJmZvLjfMjjLoby43zJAy6G8uN8yShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAAMI+AmAAEo4BCAISiQEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SJGU0MzJlNWU4LTI2ZjQtNWJhMi1iM2Q0LTkwZDAzZGI3Y2Y5ZRgAIAAoADCamby43zI49qG8uN8yQPahvLjfMkocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAADCPgJgABKsAQgJEqcBChxxcXNmN1BYS2xrMG1Hc2FlS2N6NlloTWkrL009EiQ1OGY2MDNhNi0yYTM2LTQxZTUtYWQ0OS0wNTVhZDM0ZGU2ZDcYACAAKAAwi6iF/JwzOM6zhfycM0DOs4X8nDNKHGg1UjRwN09KeVhGUWxPd1ZEZnBtdFlvQjJxND1aHiIcNWRoclI0T3RIbkQ0MzJ4QUkva1hHWVp2dG5ZPWUAAAAAwj4CYAASrAEIChKnAQocOXYwMmV1bC9nNkd3L0pRZnRmU2lhUThiS1BrPRIkM2JiNjY1MmUtMjMyMC00OTMwLWI2ZjQtYjFkZGQwNjdlZDJiGAAgACgAMI3urKadMzib8aymnTNAm/Gspp0zShxtVDNFSUlTbXZaTmlQVUloSDJwOU9JNlp6eVk9Wh4iHE82akExL2JYRWF6MENsdVcxSEF4UDZOYyttUT1l/ZyMSsI+AmAFMAA4AA==",
+   "version": 1
+}
